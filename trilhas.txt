@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "nome": "Trilha de aprendizem de ads",
+    "area": "dados",
+    "nivel_prioridade": 5,
+    "formato": "online",
+    "habilidades": [
+      "Hards",
+      "Tecnico"
+    ]
+  },
+  {
+    "id": 4,
+    "nome": "Aprendendo SQL",
+    "area": "Dados",
+    "nivel_prioridade": 1,
+    "formato": "online",
+    "habilidades": [
+      "Analise Dados",
+      "Consultas De Dados",
+      "Filtragem De Dados"
+    ]
+  },
+  {
+    "id": 5,
+    "nome": "Aprendendo python",
+    "area": "Codigo",
+    "nivel_prioridade": 2,
+    "formato": "online",
+    "habilidades": [
+      "Logica",
+      "Ia",
+      "Automacao"
+    ]
+  }
+]
